@@ -1,6 +1,6 @@
 # FlyRank Auth API
 
-Week 2 / Assignment A4, Python lane. A small REST API where users can sign up, log in and log out, and where some routes only open if you send a valid token. Built with FastAPI and Supabase Auth.
+A4, Python lane. A small REST API where users can sign up, log in and log out, and where some routes only open if you send a valid token. Built with FastAPI and Supabase Auth.
 
 No passwords are stored in this project and nothing is hashed by hand. Supabase does all of that. This server does the backend half: take a token, check it with Supabase, and either open the door or refuse.
 
