@@ -169,4 +169,4 @@ README.md
   gets submitted.
 -->
 
-Not done yet, this stage is optional.
+Skipped for this submission — this stage is optional, and the exercise only works if the prompt is written from memory rather than generated, so it's left undone rather than faked.

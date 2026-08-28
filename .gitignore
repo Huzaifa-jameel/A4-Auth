@@ -17,3 +17,6 @@ env/
 .vscode/
 .idea/
 .DS_Store
+
+# Local Claude Code project instructions, not part of the submission
+CLAUDE.md
